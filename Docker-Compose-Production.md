@@ -11,15 +11,15 @@ services:
       - traefik.enable=true
 
       # Redirect to HTTPS
-      - traefik.http.routers.weleda-webcenter-text-export0.entrypoints=http
-      - traefik.http.routers.weleda-webcenter-text-export0.rule=Host(`webcenter-text-export.manuele-vaccari.ch`)
-      - traefik.http.routers.weleda-webcenter-text-export0.middlewares=to_https
+      - traefik.http.routers.weleda_webcenter_text_export0.entrypoints=http
+      - traefik.http.routers.weleda_webcenter_text_export0.rule=Host(`webcenter-text-export.manuele-vaccari.ch`)
+      - traefik.http.routers.weleda_webcenter_text_export0.middlewares=to_https
 
       # Main site
-      - traefik.http.routers.weleda-webcenter-text-export.entrypoints=https
-      - traefik.http.routers.weleda-webcenter-text-export.rule=Host(`webcenter-text-export.manuele-vaccari.ch`)
-      - traefik.http.routers.weleda-webcenter-text-export.tls=true
-      - traefik.http.routers.weleda-webcenter-text-export.tls.certresolver=le
+      - traefik.http.routers.weleda_webcenter_text_export.entrypoints=https
+      - traefik.http.routers.weleda_webcenter_text_export.rule=Host(`webcenter-text-export.manuele-vaccari.ch`)
+      - traefik.http.routers.weleda_webcenter_text_export.tls=true
+      - traefik.http.routers.weleda_webcenter_text_export.tls.certresolver=le
 
 networks:
   traefik_proxy:
